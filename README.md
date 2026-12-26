@@ -4,11 +4,11 @@
 
 **A digital product marketplace for independent creators and buyers**
 
-### 🌐 [Live Demo](https://next-mart-eta.vercel.app/) · ⚙️ [Backend API](https://next-mart-server-xi.vercel.app/)
+### 🌐 [Live Demo](https://next-mart-eta.vercel.app/) · ⚙️ [Backend API](https://next-mart-server-phi.vercel.app/)
 
 </div>
 
-> This repository contains the **frontend** (Next.js App Router). The backend is deployed separately: [Backend API](https://next-mart-server-xi.vercel.app/).
+> This repository contains the **frontend** (Next.js App Router). The backend is deployed separately: [Backend API](https://next-mart-server-phi.vercel.app/).
 
 ## ✨ Features
 
@@ -52,7 +52,7 @@ NEXT_PUBLIC_AUTH_URL=http://localhost:5000/api/auth
 NEXT_PUBLIC_IMGBB_API_KEY=your_imgbb_api_key
 ```
 
-To use the deployed backend instead, replace `http://localhost:5000` with `https://next-mart-server-xi.vercel.app` in both URLs.
+To use the deployed backend instead, replace `http://localhost:5000` with `https://next-mart-server-phi.vercel.app` in both URLs.
 
 Without `NEXT_PUBLIC_API_URL`, the home, catalog and product pages show preview data. Dashboards and payments need a running backend.
 
@@ -69,11 +69,12 @@ src/
 
 | Method | Endpoint | Purpose |
 | --- | --- | --- |
-| GET | `/api/home` | Home page data |
+| GET | `/api/products/featured` | Featured products |
+| GET | `/api/products/trending` | Trending products |
 | GET | `/api/products` | Product list with filters |
 | GET | `/api/products/:slug` | Product details |
 | POST | `/api/ai/recommend` | AI recommendations |
-| POST | `/api/checkout` | Start checkout |
+| POST | `/api/payments/create-checkout-session` | Start checkout |
 | POST | `/api/checkout/verify` | Verify payment |
 
 ## 📜 Scripts
